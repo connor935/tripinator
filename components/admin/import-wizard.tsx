@@ -229,7 +229,9 @@ export function ImportWizard() {
 											</>
 										) : (
 											<td colSpan={5} className="px-2 py-1 text-red-700">
-												{r.errors.map((e) => t(e.key, e.values)).join(" · ")}
+												{r.errors
+													.map((e) => t(e.key, e.values ?? {}))
+													.join(" · ")}
 											</td>
 										)}
 									</tr>
