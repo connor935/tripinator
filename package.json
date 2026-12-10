@@ -58,7 +58,7 @@
 		"typescript": "^6"
 	},
 	"volta": {
-		"node": "24.18.0"
+		"node": "24.24.0"
 	},
 	"overrides": {
 		"@esbuild-kit/core-utils": {
